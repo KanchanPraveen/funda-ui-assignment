@@ -1,0 +1,35 @@
+{
+  "cookies": [
+    {
+      "name": "didomi_token",
+      "value": "eyJ1c2VyX2lkIjoiMTk5OTYyMjgtYWIyYy02YzYzLWI1MzktMjA3MmJjMTMwOGM2IiwiY3JlYXRlZCI6IjIwMjUtMDktMjlUMTU6NDE6MTAuMTk0WiIsInVwZGF0ZWQiOiIyMDI1LTA5LTI5VDE1OjQxOjIzLjcxMloiLCJ2ZW5kb3JzIjp7ImVuYWJsZWQiOlsiZ29vZ2xlIiwiYzpxdWFsdHJpY3MtYWM2TUpXZ0EiLCJjOmdvb2dsZWFuYS00VFhuSmlnUiIsImM6ZnVuZGFwYXJ0LWlCTmdYV3dYIiwiYzpkYXRhZG9nLXJkdFk3QW1FIiwiYzpmdW5kYWZ1bmMtQUhoRDJZcTMiLCJjOnNlZ21lbnQtR1FwV1BRaEsiLCJjOmdvb2dsZWFuYS1qYWduNk5uZyIsImM6b3B0aW1pemVseS04MjJBNnFOZyIsImM6Y2xvdWRmbGFyZS04Zm5hM0VIQSIsImM6Z29vZ2xldGFnLWVFWVBqMzJaIiwiYzpob3RqYXItVDgyanRDVXEiLCJjOnNhbGVzZm9yY2Uta0s3cnBleFkiLCJjOmluZy1qcVg2ZDN0WSJdfSwicHVycG9zZXMiOnsiZW5hYmxlZCI6WyJhZHZlcnRpc2VtZW50LWdyb3VwIiwicGVyc29uYWxpc2F0aW9uLWdyb3VwIl19LCJ2ZXJzaW9uIjoyLCJhYyI6IkV0LUFJQkVrRURBS01BbHZnQUFBLkFBQUEifQ==",
+      "domain": ".funda.nl",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "euconsent-v2",
+      "value": "CQYgfgAQYgfgAAHABBENB-FgAP_gAAEAABpYGWNBzC5dRAFCCCZwYJsAOQQVoNAAJEQgAAIAAgABgAKAIAQCkEEAFADAAAACAAAAIAABAAJAEAAAAAAAAAAAAAAAQAAAAAIIIAAAgAIBAAAIAAAAAAAAQAAAgAAAAAAAkAAAAIIAQEC2YBYACwAHgBVADEAG8APwBHADFAGvAVYAtkAUlABgACC6JSADAAEF0R0AGAAILohIAMAAQXRLQAYAAgui.f_wAACAAAAAA",
+      "domain": ".funda.nl",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "didomi_consent",
+      "value": "analytical-group,advertisement-group,functional-group,personalisation-group,cookies,select_basic_ads,create_ads_profile,select_personalized_ads,create_content_profile,select_personalized_content,measure_ad_performance,market_research,improve_products,use_limited_data_to_select_content,measure_content_performance",
+      "domain": ".funda.nl",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
